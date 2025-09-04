@@ -1,0 +1,12 @@
+torch
+torchvision
+torchaudio
+transformers
+accelerate
+safetensors
+xformers
+einops
+git+https://github.com/huggingface/diffusers
+runpod
+huggingface_hub
+boto3
